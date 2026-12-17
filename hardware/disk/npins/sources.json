@@ -9,9 +9,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "6a4d8dfe4ae5803b9a16c7312cd37376afe2cdcb",
-      "url": "https://github.com/nix-community/disko/archive/6a4d8dfe4ae5803b9a16c7312cd37376afe2cdcb.tar.gz",
-      "hash": "sha256-JmALrym7jFLg1smW4prFfy1QQRjbe61HKHvqlVOuNlk="
+      "revision": "a4a30114d91417e1cb2e211418eb8a952cbfd760",
+      "url": "https://github.com/nix-community/disko/archive/a4a30114d91417e1cb2e211418eb8a952cbfd760.tar.gz",
+      "hash": "sha256-VIwO+hqaTPucB9gInsZNw3VCpLr+irPc+nq6IVZhpAc="
     }
   },
   "version": 8
