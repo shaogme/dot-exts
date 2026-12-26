@@ -9,9 +9,9 @@
       },
       "branch": "release",
       "submodules": false,
-      "revision": "37750c18142eba750d2aae05c279b0ca446c93a8",
-      "url": "https://github.com/xddxdd/nix-cachyos-kernel/archive/37750c18142eba750d2aae05c279b0ca446c93a8.tar.gz",
-      "hash": "sha256-SnUiJ3BMsY8YNljRtdzpBNJUh6/AHb5/JuJpVLjoOVA="
+      "revision": "70bd3dadd8a7f919029743463e5256865c00b23d",
+      "url": "https://github.com/xddxdd/nix-cachyos-kernel/archive/70bd3dadd8a7f919029743463e5256865c00b23d.tar.gz",
+      "hash": "sha256-2liMWpyZrp/mq1OVZ93TomMK7CzCnGRvG+BHn9dKmiM="
     }
   },
   "version": 8
