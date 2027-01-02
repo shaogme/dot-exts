@@ -12,6 +12,7 @@ let
   
   btrfs = callExt ./hardware/disk/btrfs;
   cachyos = callExt ./kernel/cachyos;
+  xanmod = callExt ./kernel/xanmod;
 
   # Base module with global options
   baseModule = ./core/options.nix;
@@ -25,6 +26,7 @@ in
   nixosModules = {
     hardware.disk.btrfs = wrapModule btrfs.nixosModule;
     kernel.cachyos = wrapModule cachyos.nixosModule;
+    kernel.xanmod = wrapModule xanmod.nixosModule;
     testMode = baseModule;
     
     default = { ... }: {
@@ -35,4 +37,5 @@ in
   # Individual component access
   hardware.disk.btrfs = btrfs;
   kernel.cachyos = cachyos;
+  kernel.xanmod = xanmod;
 }

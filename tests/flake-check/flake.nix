@@ -13,7 +13,7 @@
       system = "x86_64-linux";
       modules = [
         # Import the library via Flake
-        dot-exts.nixosModules.kernel.cachyos
+        dot-exts.nixosModules.kernel.xanmod
         dot-exts.nixosModules.hardware.disk.btrfs
         
         {
@@ -32,8 +32,8 @@
             };
           };
           
-          # --- CachyOS Config ---
-          exts.kernel.cachyos.enable = true;
+          # --- XanMod Config ---
+          exts.kernel.xanmod.enable = true;
 
           # --- Minimal System Requirements ---
           boot.loader.grub.device = "nodev";

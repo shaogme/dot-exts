@@ -1,0 +1,5 @@
+{ ... }:
+
+{
+  nixosModule = import ./module.nix;
+}
